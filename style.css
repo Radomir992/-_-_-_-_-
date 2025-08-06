@@ -1,0 +1,17 @@
+img {
+    width: 300px;
+}
+p {
+    color: blue;
+}
+body {
+    background-image: url("https://i0.wp.com/picjumbo.com/wp-content/uploads/red-and-blue-pillars-wallpaper-abstract-background-free-image.jpeg?w=600&quality=80");
+    background-size: cover;
+}
+button {
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+    border-radius: 100px;
+
+}
